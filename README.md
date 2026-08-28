@@ -27,5 +27,5 @@ UI -> Service -> Interface
 Miksi tämä on oikea tapa?
 Koska se noudattaa Microsoftin virallista DI-mallia:
 “Injection of the service into the constructor of the class where it's used.”
-“The worker service doesn't use the concrete type, only the interface.”
+“Service doesn't use the concrete type, only the interface.”
 “The DI container creates the instance.”
