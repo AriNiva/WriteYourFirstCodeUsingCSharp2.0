@@ -2,7 +2,7 @@
 
 namespace WriteYourFirstCodeUsingCSharp2._0.UI
 {
-    internal class LearningPathUI(ILearningPathLogic service)
+    internal class LearningPathUI(ILearningPathLogic logic)
     {
         // UI tulostaa
         // UI ei tee logiikkaa
@@ -11,8 +11,8 @@ namespace WriteYourFirstCodeUsingCSharp2._0.UI
 
         public void Execute()
         {
-            string message = service.GetLearningPathName();
-            Console.WriteLine(message);
+            string learningPath = logic.GetLearningPathName();
+            Console.WriteLine(learningPath);
             Console.WriteLine();
         }
     }
