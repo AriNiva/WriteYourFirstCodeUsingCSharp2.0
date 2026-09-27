@@ -6,7 +6,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
     public class LearningPathLogicServiceTests
     {
         [Fact]
-        public void GetLearningPathName_ReturnsCorrectString() 
+        public void GetLearningPathName_Returns_Correct_String() 
         {
             // Testi varmistaa, että logiikkapalvelu palauttaa odotetun merkkijonon.
 

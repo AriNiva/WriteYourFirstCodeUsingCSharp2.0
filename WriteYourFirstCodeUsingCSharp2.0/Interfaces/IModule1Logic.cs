@@ -3,7 +3,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Interfaces
 {
     internal interface IModule1Logic
     {
-        string GetModuleHeader();
+        string GetModule1Header();
         string GetExample1Header();
         List<string> GetExample1();
         string GetExample2Header();
@@ -12,8 +12,8 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Interfaces
         List<string> GetExample3();
         string GetChallengeHeader();
         List<string> GetChallenge();
-
-
-
     }
 }
+
+
+

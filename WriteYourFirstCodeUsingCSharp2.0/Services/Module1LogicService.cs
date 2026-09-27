@@ -5,10 +5,10 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 {
     internal class Module1LogicService : IModule1Logic
     {
-        public string GetModuleHeader() 
+        public string GetModule1Header() 
         {
-            string moduleHeader = "Module 1: Write your first C# code.";
-            return moduleHeader;
+            string module1Header = "Module 1: Write your first C# code.";
+            return module1Header;
         }
 
         public string GetExample1Header() 
@@ -19,10 +19,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public List<string> GetExample1() 
         {
-            List<string> example1Strings = new List<string>();
-
-            example1Strings.Add("Run your first code");
-            example1Strings.Add("Hello, World!");
+            List<string> example1Strings = ["Run your first code", "Hello, World!"];
 
             return example1Strings;
         }
@@ -35,7 +32,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public string GetExample2() 
         {
-            string example2String = $"Congratulations! You wrote your first lines of code.";
+            string example2String = "Congratulations! You wrote your first lines of code.";
             return example2String;
         }
 
@@ -47,10 +44,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public List<string> GetExample3() 
         { 
-            List<string> example3Strings = new List<string>();
-
-            example3Strings.Add("Congratulations!");
-            example3Strings.Add("You wrote your first lines of code.");
+            List<string> example3Strings = ["Congratulations!", "You wrote your first lines of code."];
 
             return example3Strings;
         }
@@ -63,10 +57,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public List<string> GetChallenge() 
         { 
-            List<string> challengeStrings = new List<string>();
-
-            challengeStrings.Add("This is the first line");
-            challengeStrings.Add("This is the second line");
+            List<string> challengeStrings = ["This is the first line", "This is the second line"];
 
             return challengeStrings;
         }

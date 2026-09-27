@@ -6,7 +6,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.UI
     {
         public void Execute() 
         {
-            string moduleHeader = logic.GetModuleHeader();
+            string moduleHeader = logic.GetModule1Header();
             string example1Header = logic.GetExample1Header();
             string example2Header = logic.GetExample2Header();
             string example3Header = logic.GetExample3Header();
