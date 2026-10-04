@@ -5,13 +5,13 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
     public class Module1LogicServiceTests
     {
         [Fact]
-        public void GetModuleHeader_Returns_Correct_String() 
+        public void GetModule1Header_Returns_Correct_String() 
         {
             // Arrange
             var service = new Module1LogicService();
 
             // Act
-            var result = service.GetModuleHeader();
+            var result = service.GetModule1Header();
 
             // Assert
             Assert.Equal("Module 1: Write your first C# code.", result);
