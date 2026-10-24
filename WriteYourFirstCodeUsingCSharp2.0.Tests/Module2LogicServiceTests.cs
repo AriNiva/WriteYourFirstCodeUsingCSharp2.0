@@ -210,5 +210,84 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
                 line => Assert.Equal("Isabella", line),
                 line => Assert.Equal("Yasmin", line)); 
         }
+
+        [Fact]
+        public void GetInitializeVariableHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module2LogicService();
+
+            // Act
+            var result = service.GetInitializeVariableHeader();
+
+            // Assert
+            Assert.Equal("-- Initialize variable --", result);
+        }
+
+        [Fact]
+        public void GetInitializeVariable_Returns_Correct_String() 
+        { 
+            // Arrange
+            var service = new Module2LogicService();
+
+            // Act 
+            var result = service.GetInitializeVariable();
+
+            // Assert
+            Assert.Equal("Bob", result);
+        }
+
+        [Fact]
+        public void GetImplicitlyTypedVariablesHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module2LogicService();
+
+            // Act
+            var result = service.GetImplicitlyTypedVariablesHeader();
+
+            // Assert
+            Assert.Equal("-- Print implicitly typed variables --", result);
+        }
+
+        [Fact]
+        public void GetImplicitlyTypedVariables_Returns_Correct_List() 
+        {
+            // Arrange
+            var service = new Module2LogicService();
+
+            // Act
+            var lines = service.GetImplicitlyTypedVariables();
+
+            // Assert
+            Assert.Collection(lines,
+                line => Assert.Equal("Hello World!", line),
+                line => Assert.Equal("1", line)); 
+        }
+
+        [Fact]
+        public void GetChallenge2Header_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module2LogicService();
+
+            // Act 
+            var result = service.GetChallenge2Header();
+
+            // Assert
+            Assert.Equal("-- Challenge 2 --", result);
+        }
+
+        [Fact]
+        public void GetChallenge2_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module2LogicService();
+
+            var result = service.GetChallenge2();
+
+            // Assert
+            Assert.Equal("Hello Bob. You have 3 messages in your inbox. The temperature is 34,4 celsius.", result);
+        }
     }
 }
