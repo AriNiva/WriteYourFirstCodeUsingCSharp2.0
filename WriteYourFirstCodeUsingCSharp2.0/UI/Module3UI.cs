@@ -1,13 +1,18 @@
-﻿using WriteYourFirstCodeUsingCSharp2._0.Interfaces;
+﻿using System.Text;
+using WriteYourFirstCodeUsingCSharp2._0.Interfaces;
 
 namespace WriteYourFirstCodeUsingCSharp2._0.UI
 {
     internal class Module3UI(IModule3Logic logic)
     {
         public void Execute() 
-        { 
+        {
+            Console.OutputEncoding = Encoding.UTF8; // Tämä täytyy lisätä jotta japanilaiset kirjaimet näkyvät konsolissa.
+
             string module3Header = logic.GetModule3Header();
             string characterEscapeSequencesHeader = logic.GetCharacterEscapeSequencesHeader();
+            string formatOutputUsingCharacterEscapeSequencesHeader = logic.GetFormatOutputUsingCharacterEscapeSequencesHeader();
+            string japaneseInvoiceExampleHeader = logic.GetJapaneseInvoiceExampleHeader();
 
 
             Console.WriteLine("========================================");
@@ -18,6 +23,16 @@ namespace WriteYourFirstCodeUsingCSharp2._0.UI
             Console.WriteLine(characterEscapeSequencesHeader);
             Console.WriteLine();
             PrintLines(logic.GetCharacterEscapeSequences());
+            Console.WriteLine();
+
+            Console.WriteLine(formatOutputUsingCharacterEscapeSequencesHeader);
+            Console.WriteLine();
+            PrintLines(logic.GetFormatOutputUsingCharacterEscapeSequences());
+            Console.WriteLine();
+
+            Console.WriteLine(japaneseInvoiceExampleHeader);
+            Console.WriteLine();
+            PrintLines(logic.GetJapaneseInvoiceExample());
             Console.WriteLine();
         }
 
