@@ -1,5 +1,5 @@
 DI-mallin virtaussuunta:
-UI -> Service -> Interface
+UI -> Service -> Interface (vai UI -> Interface -> Service?)
 
 1. Rajapinta
    Rajapinta kuvaa logiikan, ei UI:ta.

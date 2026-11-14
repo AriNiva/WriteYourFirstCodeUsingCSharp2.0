@@ -29,7 +29,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public string GetFormatOutputUsingCharacterEscapeSequencesHeader() 
         {
-            string formatOutputUsingCharacterEscapeSequencesHeader = "-- Format output using charcter escape sequences --";
+            string formatOutputUsingCharacterEscapeSequencesHeader = "-- Format output using character escape sequences --";
             return formatOutputUsingCharacterEscapeSequencesHeader;
         }
 
@@ -106,7 +106,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
             return concatenateMultipleVariablesAndLiteralStringsHeader;
         }
 
-        public string ConcatenateMultipleVariablesAndLiteralStrings() 
+        public string GetConcatenateMultipleVariablesAndLiteralStrings() 
         {
             string firstName = "Bob";
             string greeting = "Hello";
@@ -171,6 +171,52 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
             string message = $"{updateText} {version}!";
 
             return message;
+        }
+
+        public string GetAvoidIntermediateVariablesStringInterpolationHeader() 
+        {
+            string avoidIntermediateVariablesStringInterpolationHeader = "-- Avoid intermediate variables string interpolation --";
+            return avoidIntermediateVariablesStringInterpolationHeader;
+        }
+
+        public string GetAvoidIntermediateVariablesStringInterpolation() 
+        {
+            int version = 11;
+            string updateText = "Update to Windows";
+
+            return $"{updateText} {version}!";
+        }
+
+        public string GetCombineVerbatimLiteralsAndStringInterpolationHeader() 
+        {
+            string combineVerbatimLiteralsAndStringInterpolationHeader = "-- Combine verbatim literals and string interpolation --";
+            return combineVerbatimLiteralsAndStringInterpolationHeader;
+        }
+
+        public string GetCombineVerbatimLiteralsAndStringInterpolation() 
+        {
+            string projectName = "First-Project";
+            return $@"C:\Output\{projectName}\Data";
+        }
+
+        public string GetChallenge3Header() 
+        {
+            string challenge3Header = "-- Challenge 3 --";
+            return challenge3Header;
+        }
+
+        public List<string> GetChallenge3() 
+        {
+            string projectName = "ACME";
+            string englishLocation = $@"c:\Exercise\{projectName}\data.txt";
+            string russianMessage = "\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0432\u044b\u0432\u043e\u0434";
+            string russianLocation = $@"c:\Exercise\{projectName}\ru-RU\data.txt";
+
+            List<string> challenge3 =
+                [$"View English output:\n\t{englishLocation}\n",
+                 $"{russianMessage}:\n\t{russianLocation}\n"];
+
+            return challenge3;
         }
     }
 }

@@ -16,7 +16,7 @@
         string GetConcatenateLiteralStringAndVariableHeader();
         string GetConcatenateLiteralStringAndVariable();
         string GetConcatenateMultipleVariablesAndLiteralStringsHeader();
-        string ConcatenateMultipleVariablesAndLiteralStrings();
+        string GetConcatenateMultipleVariablesAndLiteralStrings();
         string GetAvoidIntermediateVariablesConcatenateHeader();
         string GetAvoidIntermediateVariablesConcatenate();
         string GetCombineStringsUsingStringInterpolationHeader();
@@ -25,5 +25,11 @@
         string GetUseStringInterpolationToCombineLiteralStringAndVariableValue();
         string GetUseStringInterpolationWithMultipleVariablesAndLiteralStringsHeader();
         string GetUseStringInterpolationWithMultipleVariablesAndLiteralStrings();
+        string GetAvoidIntermediateVariablesStringInterpolationHeader();
+        string GetAvoidIntermediateVariablesStringInterpolation();
+        string GetCombineVerbatimLiteralsAndStringInterpolationHeader();
+        string GetCombineVerbatimLiteralsAndStringInterpolation();
+        string GetChallenge3Header();
+        List<string> GetChallenge3();
     }
 }
