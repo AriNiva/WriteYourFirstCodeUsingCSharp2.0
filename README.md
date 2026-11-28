@@ -55,7 +55,6 @@ Entä yksikkötestit-missä kohtaa ne tehdään?
 
 Paras hetki on vaiheessa 2, kun Service-luokka on valmis mutta toteutusta ei vielä ole. Miksi?
 
-Service riippuu vain rajapinnasta - voit antaa testissä mockin.
 Testit eivät tarvitse konsolia.
 Testit varmistavat, että Service kutsuu rajapintaa oikein.
 Tämä on juuri se syy, miksi dependency injection on niin hyödyllinen.

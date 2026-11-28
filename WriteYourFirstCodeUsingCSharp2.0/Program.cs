@@ -20,6 +20,8 @@ namespace WriteYourFirstCodeUsingCSharp2._0
             builder.Services.AddTransient<Module2UI>();
             builder.Services.AddTransient<IModule3Logic, Module3LogicService>();
             builder.Services.AddTransient<Module3UI>();
+            builder.Services.AddTransient<IModule4Logic, Module4LogicService>();
+            builder.Services.AddTransient<Module4UI>();
 
             using IHost host = builder.Build();
 
@@ -34,6 +36,9 @@ namespace WriteYourFirstCodeUsingCSharp2._0
 
             Module3UI module3UI = host.Services.GetRequiredService<Module3UI>();
             module3UI.Execute();
+
+            Module4UI module4UI = host.Services.GetRequiredService<Module4UI>();
+            module4UI.Execute();
 
             await host.RunAsync();
         }
