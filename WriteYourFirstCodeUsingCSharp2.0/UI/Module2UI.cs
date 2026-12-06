@@ -46,7 +46,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.UI
 
             Console.WriteLine(boolLiteralHeader);
             Console.WriteLine();
-            foreach (string exampleBools in logic.GetBoolLiterals()) 
+            foreach (bool exampleBools in logic.GetBoolLiterals()) 
             { 
                 Console.WriteLine(exampleBools);
             }

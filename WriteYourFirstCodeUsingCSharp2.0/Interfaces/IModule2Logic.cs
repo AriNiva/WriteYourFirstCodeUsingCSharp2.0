@@ -11,7 +11,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Interfaces
         string GetDecimalLiteralHeader();
         decimal GetDecimalLiteral();
         string GetBoolLiteralsHeader();
-        List<string> GetBoolLiterals();
+        List<bool> GetBoolLiterals();
         string GetVariableExamplesHeader();
         List<string> GetVariableExamples();
         string GetDeclareAndAssignVariableValueHeader();

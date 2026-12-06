@@ -116,12 +116,13 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
             var service = new Module2LogicService();
 
             // Act
-            var lines = service.GetBoolLiterals();
+            var values = service.GetBoolLiterals();
 
             // Assert
-            Assert.Collection(lines,
-                line => Assert.Equal("True", line),
-                line => Assert.Equal("False", line));
+            Assert.Collection(values,
+                value => Assert.True(value),
+                value => Assert.False(value));
+            
         }
 
         [Fact]

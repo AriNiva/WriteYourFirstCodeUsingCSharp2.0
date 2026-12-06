@@ -53,12 +53,12 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
             return boolLiteralHeader;
         }
 
-        public List<string> GetBoolLiterals() 
+        public List<bool> GetBoolLiterals() 
         {
             bool exampleTrue = true;
             bool exampleFalse = false;
 
-            List <string> exampleBools = [exampleTrue.ToString(), exampleFalse.ToString()]; 
+            List <bool> exampleBools = [exampleTrue, exampleFalse]; 
 
             return exampleBools;
         }
