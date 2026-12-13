@@ -1,123 +1,108 @@
-DI-mallin virtaussuunta:
-UI -> Service -> Interface (vai UI -> Interface -> Service?)
+# WriteYourFirstCodeUsingCSharp2.0
 
-1. Rajapinta
-   Rajapinta kuvaa logiikan, ei UI:ta.
+# Project Overview
 
-2. Service
-   Service toteuttaa rajapinnan:
-   - tekee laskennan
-   - muodostaa tulostettavan tekstin
-   - ei tulosta
-   - ei lue syötettä
-   - ei kutsu UI:ta
+This project is based on the Microsoft Learn learning path *Write Your First Code Using C#*. The original learning exercises have been refactored into a Dependency Injection (DI) based architecture to practice software design principles, separation of concerns, and unit testing.
 
-3. UI
-   UI:
-   - tulostaa
-   - kutsuu Serviceä
-   - ei tee logiikkaa
-   - ei toteuta logiikkarajapintaa
+The purpose of the project is not only to learn C# syntax, but also to explore how small applications can be structured using interfaces, services, dependency injection, and automated tests.
 
-4. Program.cs
-   DI-säiliö:
-   - rekisteröi rajapinnan ja toteutuksen
-   - injektoi Service -> UI
+# Architecture
 
-Miksi tämä on oikea tapa?
-Koska se noudattaa Microsoftin virallista DI-mallia:
-“Injection of the service into the constructor of the class where it's used.”
-“Service doesn't use the concrete type, only the interface.”
-“The DI container creates the instance.”
+The application follows a layered architecture:
 
-PROJEKTIN RAKENTAMINEN
+UI → Interface → Service
 
-Aloita rajapinnasta (Interface) Tämä on se sopimus jonka varaan muu koodi rakentuu. Miksi ensin?
+# Interface Layer
 
-Rajapinta määrittää mitä toimintoja järjestelmä tarvitsee.
-Se pakottaa sinut miettimään mitä haluat tehdä ennen kuin mietit miten se tehdään.
-Yksikkötestit on helpompi kirjoittaa, kun rajapinta on olemassa.
+Interfaces define the contract that services must implement.
 
-Tee palveluluokka (Service) Tämä on sovelluksen "aivot". Miksi toisena?
+Responsibilities:
 
-Service käyttää rajapintaa, mutta ei tiedä toteutuksesta mitään.
-Voit kirjoittaa sen täysin ilman konsolia, tiedostoa, tai mitään muuta.
-Yksikkötestit voidaan kirjoittaa heti, koska Service riippuu vain rajapinnasta.
+- Define available functionality
+- Decouple consumers from implementations
+- Improve testability
 
-Tee rajapinnan toteutus. Tämä on se konkreettinen tapa, jolla viesti tulostetaan. Miksi vasta kolmantena?
+# Service Layer
 
-Toteutus ei vaikuta Service-luokan logiikkaan.
-Voit vaihtaa toteutuksen myöhemmin ilman, että mikään muu hajoaa.
+Services contain the application logic.
 
-Tee Program.cs (Main) Tämä on sovelluksen "kokoonpanopaikka". Miksi viimeisenä? Kun kaikki palaset ovat valmiit, Main vain yhdistää ne.
+Responsibilities:
 
-Entä yksikkötestit-missä kohtaa ne tehdään?
+- Perform calculations
+- Build output data
+- Process values and collections
+- Remain independent from the user interface
 
-Paras hetki on vaiheessa 2, kun Service-luokka on valmis mutta toteutusta ei vielä ole. Miksi?
+Services do **not**:
 
-Testit eivät tarvitse konsolia.
-Testit varmistavat, että Service kutsuu rajapintaa oikein.
-Tämä on juuri se syy, miksi dependency injection on niin hyödyllinen.
+- Write to the console
+- Read user input
+- Call UI components
 
-TESTAAMISESTA:
+# UI Layer
 
-Testaa metodit erikseen, kun ne sisältävät logiikkaa:
+The UI layer is responsible for presentation.
 
-Käyttäjän syöte. Jos metodi tekee jotain riippuen käyttäjän syötteestä:
+Responsibilities:
 
-validointi
-virheenkäsittely
-haarautuminen
-eri polut eri syötteillä -> Testaa metodi erikseen.
-Laskutoimitukset Jos metodi laskee:
+- Display information to the user
+- Format console output
+- Call services through interfaces
 
-summia
-keskiarvoja
-prosentteja
-tuloksia
-pisteitä -> testaa metodi erikseen.
-Ehdot ja haarautuminen Jos metodi sisältää:
+The UI layer does **not** contain business logic.
 
-if
-else
-switch
-useita polkuja -> Testaa jokainen polku erikseen.
-Silmukat Jos metodi sisältää:
+# Dependency Injection
 
-for
-foreach
-while
-do while -> Testaa silmukan käyttäytyminen erikseen.
-Tilaa muuttava logiikka Jos metodi:
+Dependencies are registered in `Program.cs` and injected through constructors.
 
-muuttaa olion tilaa
-lisää listaan
-poistaa listasta
-päivittää arvoja -> Testaa metodi erikseen.
-Muuttujien käyttö ja merkkijonojen rakentaminen Jos metodi:
+This follows Microsoft's recommended Dependency Injection pattern:
 
-käyttää muuttujia
-rakentaa merkkijonon useista osista
-tekee konkatenointia
-tekee interpolointia
-yhdistää arvoja tulostusta varten -> Testaa metodi erikseen.
-Muuttujien käyttö on logiikkaa joka voi mennä rikki. Siksi ne täytyy testata. Vaikka metodi vain tulostaa, se päättää mitä tulostetaan.
+- The UI depends on interfaces
+- Services implement interfaces
+- The DI container creates and injects the required objects
 
-TULOSTUKSEN MUOTOILU
+# Project Structure
 
-UI:n puolelle tehty muotoilu on arkkitehtuurisesti parempi ratkaisu. Vastuut pysyvät selkeinä.
+Interfaces/
+Services/
+UI/
+Tests/
+Program.cs
 
-Palvelu (Service)
+# Implemented Modules
 
-sisältää logiikan
-laskee
-tekee päätöksiä
+# Module 1
+- Write your first C# code
 
-UI (User Interface)
+# Module 2
+- Variables and data types
 
-vastaa esityksestä
-muotoilee tulosteen
-lisää otsikot
-lisää tyhjät rivit
-lisää erottimet
-Kun muotoilu on UI:ssa, palvelu pysyy puhtaana logiikkaluokkana. Tämä on juuri se malli, jota käytetään oikeissa DI-pohjaisissa sovelluksissa. Myös testattavuuden kannalta paras ratkaisu. Testit pysyvät vakaampina.
+# Module 3
+- String formatting
+- Escape sequences
+- String interpolation
+- Verbatim strings
+- Unicode characters
+
+# Module 4
+- Numeric operations
+- Casting
+- Division and remainders
+- Loops
+- Increment and decrement operators
+- Fahrenheit to Celsius conversion
+
+# Unit Testing
+
+The project contains a separate xUnit test project.
+
+Logic services are tested independently from the UI layer to ensure correctness and maintainability.
+
+# Learning Goals
+
+- Learn C#
+- Practice Dependency Injection
+- Understand interface-based design
+- Write maintainable code
+- Learn xUnit testing
+- Explore software architecture fundamentals

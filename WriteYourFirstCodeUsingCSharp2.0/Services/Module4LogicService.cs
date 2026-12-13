@@ -40,7 +40,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public string GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader() 
         {
-            string moreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader = "-- More advanced case of adding numbers and concatenating strings";
+            string moreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader = "-- More advanced case of adding numbers and concatenating strings --";
             return moreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader;
         }
 
@@ -79,8 +79,8 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public string GetPerformBasicMathOperationsHeader() 
         {
-            string getPerformBasicMathOperationsHeader = "-- Perform basic math operations --";
-            return getPerformBasicMathOperationsHeader;
+            string PerformBasicMathOperationsHeader = "-- Perform basic math operations --";
+            return PerformBasicMathOperationsHeader;
         }
 
         public List<string> GetPerformBasicMathOperations() 
@@ -317,7 +317,7 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Services
 
         public string GetIncrementOperatorBeforeAndAfterTheValueHeader() 
         {
-            string incrementOperatorBeforeAndAfterTheValueHeader = "Increment operator before and after the value --";
+            string incrementOperatorBeforeAndAfterTheValueHeader = "-- Increment operator before and after the value --";
             return incrementOperatorBeforeAndAfterTheValueHeader;
         }
 

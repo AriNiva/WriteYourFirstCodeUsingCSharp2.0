@@ -70,6 +70,58 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
         }
 
         [Fact]
+        public void GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader();
+
+            // Assert
+            Assert.Equal("-- More advanced case of adding numbers and concatenating strings --", result);
+        }
+
+        [Fact]
+        public void GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStrings_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStrings();
+
+            // Assert
+            Assert.Equal("Bob sold 77 widgets.", result);
+        }
+
+        [Fact]
+        public void GetAddParenthesesToClarifyYourIntentionToTheCompilerHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetAddParenthesesToClarifyYourIntentionToTheCompilerHeader();
+
+            // Assert
+            Assert.Equal("-- Add parentheses to clarify your intention to the compiler --", result);
+        }
+
+        [Fact]
+        public void GetAddParenthesesToClarifyYourIntentionToTheCompiler_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetAddParenthesesToClarifyYourIntentionToTheCompiler();
+
+            // Assert
+            Assert.Equal("Bob sold 14 widgets.", result);
+        }
+
+        [Fact]
         public void GetPerformBasicMathOperationsHeader_Returns_Correct_String() 
         {
             // Arrange
@@ -100,6 +152,102 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
         }
 
         [Fact]
+        public void GetPerformDivisionUsingLiteralDecimalDataHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetPerformDivisionUsingLiteralDecimalDataHeader();
+
+            // Assert
+            Assert.Equal("-- Perform division using literal decimal data --", result);
+        }
+
+        [Fact]
+        public void GetPerformDivisionUsingLiteralDecimalData_Returns_Correct_List() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var lines = service.GetPerformDivisionUsingLiteralDecimalData();
+
+            // Assert
+            Assert.Collection(lines,
+                line => Assert.Equal(1.4m, line),
+                line => Assert.Equal(1.4m, line),
+                line => Assert.Equal(1.4m, line));
+        }
+
+        [Fact]
+        public void GetCastResultsOfIntegerDivisionHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetCastResultsOfIntegerDivisionHeader();
+
+            // Assert
+            Assert.Equal("-- Cast results of integer division --", result);
+        }
+
+        [Fact]
+        public void GetCastResultsOfIntegerDivision_Returns_Correct_Quotient() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetCastResultsOfIntegerDivision();
+
+            // Assert
+            Assert.Equal(1.4m, result);
+        }
+
+        [Fact]
+        public void GetDetermineRemainderAfterIntegerDivisionHeader_Returns_Correct_String() 
+        {  
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetDetermineRemainderAfterIntegerDivisionHeader();
+
+            // Assert
+            Assert.Equal("-- Determine remainder after integer division --", result);
+        }
+
+        [Fact]
+        public void GetDetermineRemainderAfterIntegerDivision_Returns_Correct_List() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var lines = service.GetDetermineRemainderAfterIntegerDivision();
+
+            // Assert
+            Assert.Collection(lines,
+                line => Assert.Equal("Modulus of 200 / 5 : 0", line),
+                line => Assert.Equal("Modulus of 7 / 5 : 2", line));
+        }
+
+        [Fact]
+        public void GetForLoopHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetForLoopHeader();
+
+            // Assert
+            Assert.Equal("-- For-loop --", result);
+        }
+
+        [Fact]
         public void GetForLoop_Returns_Correct_List() 
         {
             // Arrange
@@ -121,6 +269,19 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
         }
 
         [Fact]
+        public void GetCSharpOrderOfOperationsHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetCSharpOrderOfOperationsHeader();
+
+            // Assert
+            Assert.Equal("-- C# order of operations --", result);
+        }
+
+        [Fact]
         public void GetCSharpOrderOfOperations_Returns_Correct_List_Of_Values() 
         {
             // Arrange
@@ -133,6 +294,19 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
             Assert.Collection(values,
                 value => Assert.Equal(23, value),
                 value => Assert.Equal(35, value));
+        }
+
+        [Fact]
+        public void GetIncrementValueHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetIncrementValueHeader();
+
+            // Assert
+            Assert.Equal("-- Increment value --", result);
         }
 
         [Fact]
@@ -155,6 +329,19 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
         }
 
         [Fact]
+        public void GetIncrementAndDecrementValueHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetIncrementAndDecrementValueHeader();
+
+            // Assert
+            Assert.Equal("-- Increment and decrement value --", result);
+        }
+
+        [Fact]
         public void GetIncrementAndDecrementValue_Returns_Correct_List_Of_Values() 
         {
             // Arrange
@@ -174,6 +361,19 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
         }
 
         [Fact]
+        public void GetIncrementOperatorBeforeAndAfterTheValueHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetIncrementOperatorBeforeAndAfterTheValueHeader();
+
+            // Assert
+            Assert.Equal("-- Increment operator before and after the value --", result);
+        }
+
+        [Fact]
         public void GetIncrementOperatorBeforeAndAfterTheValue_Returns_Correct_List_Of_Values() 
         {
             // Arrange
@@ -188,6 +388,19 @@ namespace WriteYourFirstCodeUsingCSharp2._0.Tests
                 value => Assert.Equal("Second: 2", value),
                 value => Assert.Equal("Third: 3", value),
                 value => Assert.Equal("Fourth: 4", value)); 
+        }
+
+        [Fact]
+        public void GetConvertFahrenheitToCelsiusHeader_Returns_Correct_String() 
+        {
+            // Arrange
+            var service = new Module4LogicService();
+
+            // Act
+            var result = service.GetConvertFahrenheitToCelsiusHeader();
+
+            // Assert
+            Assert.Equal("-- Convert Fahrenheit to Celsius --", result);
         }
 
         [Fact]

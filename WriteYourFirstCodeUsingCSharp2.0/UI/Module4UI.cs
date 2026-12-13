@@ -30,9 +30,34 @@ namespace WriteYourFirstCodeUsingCSharp2._0.UI
             ConsoleUIHelper.PrintInt(logic.GetAddTwoNumericValues());
             ConsoleUIHelper.PrintHeader(logic.GetMixDataTypesToForceImplicitTypeConversionsHeader());
             ConsoleUIHelper.PrintText(logic.GetMixDataTypesToForceImplicitTypeConversions());
+            ConsoleUIHelper.PrintHeader(logic.GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStringsHeader());
+            ConsoleUIHelper.PrintText(logic.GetMoreAdvancedCaseOfAddingNumbersAndConcatenatingStrings());
+            ConsoleUIHelper.PrintHeader(logic.GetAddParenthesesToClarifyYourIntentionToTheCompilerHeader());
+            ConsoleUIHelper.PrintText(logic.GetAddParenthesesToClarifyYourIntentionToTheCompiler());
             ConsoleUIHelper.PrintHeader(logic.GetPerformBasicMathOperationsHeader());
-            ConsoleUIHelper.PrintLines(logic.GetPerformBasicMathOperations());
-                
+            ConsoleUIHelper.PrintStringLines(logic.GetPerformBasicMathOperations());
+            ConsoleUIHelper.PrintHeader(logic.GetPerformDivisionUsingLiteralDecimalDataHeader());
+            ConsoleUIHelper.PrintDecimalLines(logic.GetPerformDivisionUsingLiteralDecimalData());
+            ConsoleUIHelper.PrintHeader(logic.GetCastResultsOfIntegerDivisionHeader());
+            ConsoleUIHelper.PrintDecimal(logic.GetCastResultsOfIntegerDivision());
+            ConsoleUIHelper.PrintHeader(logic.GetDetermineRemainderAfterIntegerDivisionHeader());
+            ConsoleUIHelper.PrintStringLines(logic.GetDetermineRemainderAfterIntegerDivision());
+            ConsoleUIHelper.PrintHeader(logic.GetForLoopHeader());
+            ConsoleUIHelper.PrintStringLines(logic.GetForLoop());
+            ConsoleUIHelper.PrintHeader(logic.GetCSharpOrderOfOperationsHeader());
+            ConsoleUIHelper.PrintIntLines(logic.GetCSharpOrderOfOperations());
+            ConsoleUIHelper.PrintHeader(logic.GetIncrementValueHeader());
+            ConsoleUIHelper.PrintIntLines(logic.GetIncrementValue());
+            ConsoleUIHelper.PrintHeader(logic.GetIncrementAndDecrementValueHeader());
+            ConsoleUIHelper.PrintStringLines(logic.GetIncrementAndDecrementValue());
+            ConsoleUIHelper.PrintHeader(logic.GetIncrementOperatorBeforeAndAfterTheValueHeader());
+            ConsoleUIHelper.PrintStringLines(logic.GetIncrementOperatorBeforeAndAfterTheValue());
+            ConsoleUIHelper.PrintHeader(logic.GetConvertFahrenheitToCelsiusHeader());
+            ConsoleUIHelper.PrintText(logic.GetConvertFahrenheitToCelsius());
         }
     }
 }
+
+            
+
+
